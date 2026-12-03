@@ -1,0 +1,16 @@
+name: visual_lens_app
+description: Camera object scanner powered by Gemini.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  google_generative_ai: ^0.4.6
+
+flutter:
+  uses-material-design: true
